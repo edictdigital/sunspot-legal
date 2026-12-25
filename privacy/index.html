@@ -36,7 +36,7 @@
   <p>The apartments, rooms and windows you add, the sky scans of each window, the direction a window faces, and the location of the apartment are saved in a database on your phone. They are not sent to Edict Digital or to any server of ours. We do not have servers for the app.</p>
 
   <h2>Camera and location</h2>
-  <p>To scan a window, the app uses your camera to see which parts of the sky are open, and your location to work out where the sun will be. The app processes camera images on your phone and does not save them; during a scan, ARCore also sends some of them to Google (see below). The apartment's location is saved on your phone with the apartment.</p>
+  <p>To scan a window, the app uses your camera to see which parts of the sky are open, and your location to work out where the sun will be. The app processes camera images on your phone. During a scan it keeps a low-resolution panorama of the view from the window on your phone, so you can check the scan; it never leaves the phone and is deleted with the window. During a scan, ARCore also sends some camera images to Google (see below). The apartment's location is saved on your phone with the apartment.</p>
 
   <h2>Google services</h2>
   <ul>
@@ -79,7 +79,7 @@
   <p>Eklediğin daireler, odalar ve pencereler, her pencerenin gökyüzü taraması, pencerenin baktığı yön ve dairenin konumu telefonundaki bir veritabanında saklanır. Bunlar Edict Digital'e ya da bize ait herhangi bir sunucuya gönderilmez. Uygulama için sunucumuz yoktur.</p>
 
   <h2>Kamera ve konum</h2>
-  <p>Bir pencereyi taramak için uygulama, gökyüzünün hangi kısımlarının açık olduğunu görmek için kamerayı, güneşin nerede olacağını hesaplamak için konumunu kullanır. Uygulama kamera görüntülerini telefonunda işler ve saklamaz; tarama sırasında ARCore bunların bir kısmını Google'a da gönderir (aşağıya bak). Dairenin konumu daireyle birlikte telefonunda saklanır.</p>
+  <p>Bir pencereyi taramak için uygulama, gökyüzünün hangi kısımlarının açık olduğunu görmek için kamerayı, güneşin nerede olacağını hesaplamak için konumunu kullanır. Uygulama kamera görüntülerini telefonunda işler. Tarama sırasında, taramayı kontrol edebilmen için pencereden görünen manzaranın düşük çözünürlüklü bir panoramasını telefonunda tutar; bu panorama telefondan hiçbir zaman çıkmaz ve pencereyle birlikte silinir. Tarama sırasında ARCore kamera görüntülerinin bir kısmını Google'a da gönderir (aşağıya bak). Dairenin konumu daireyle birlikte telefonunda saklanır.</p>
 
   <h2>Google hizmetleri</h2>
   <ul>
