@@ -24,23 +24,25 @@
 <main>
 <header>
   <h1>SunSpot</h1>
-  <p class="meta">Privacy Policy · Gizlilik Politikası<br>Effective / Yürürlük: 2026-12-23</p>
+  <p class="meta">Privacy Policy · Gizlilik Politikası<br>Effective / Yürürlük: 2026-12-25</p>
   <nav><a href="#en">English</a><a href="#tr">Türkçe</a></nav>
 </header>
 
 <section id="en" lang="en">
   <h2>Who we are</h2>
-  <p>SunSpot is an Android app made by Edict Digital. It shows when sunlight reaches a room through its windows. This policy explains what the app does with your information. In short: your data stays on your phone.</p>
+  <p>SunSpot is an Android app made by Edict Digital. It shows when sunlight reaches a room through its windows. This policy explains what the app does with your information. In short: what you add stays on your phone; Google (for the AR scan and the purchase) and the map provider receive only what is described below.</p>
 
   <h2>What the app keeps on your phone</h2>
   <p>The apartments, rooms and windows you add, the sky scans of each window, the direction a window faces, and the location of the apartment are saved in a database on your phone. They are not sent to Edict Digital or to any server of ours. We do not have servers for the app.</p>
 
   <h2>Camera and location</h2>
-  <p>To scan a window, the app uses your camera to see which parts of the sky are open, and your location to work out where the sun will be. Camera images are processed on your phone and are not saved. The apartment's location is saved on your phone with the apartment.</p>
+  <p>To scan a window, the app uses your camera to see which parts of the sky are open, and your location to work out where the sun will be. The app processes camera images on your phone and does not save them; during a scan, ARCore also sends some of them to Google (see below). The apartment's location is saved on your phone with the apartment.</p>
 
   <h2>Google services</h2>
   <ul>
-    <li><strong>ARCore Geospatial API:</strong> while you scan, the app may use Google's Geospatial API to find the exact direction the window faces. For this, Google receives camera images and your approximate location from your phone. Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    <li><strong>ARCore (Google Play Services for AR):</strong> the scan runs on ARCore, which Google provides. ARCore collects, on Google's behalf, information about how its API is used, performance and diagnostic data, and device identifiers, which Google uses to run and improve ARCore.</li>
+    <li><strong>ARCore Geospatial API:</strong> while you scan, whenever it is available, the app uses Google's Geospatial API to find the exact direction the window faces. For this, Google receives camera images and your device's precise location from your phone and stores them temporarily.</li>
+    <li>Google handles the data ARCore collects under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
     <li><strong>Google Play:</strong> the Home Hunter Pass is bought through Google Play. Google processes the payment; the app never sees your card or payment details. The app only remembers on your phone whether the pass was bought. Google Play may also collect information about your device and the app under Google's own policies.</li>
   </ul>
 
@@ -51,7 +53,7 @@
   <p>You can make a PDF sun report. It stays on your phone until you choose to share it, for example by email or a messaging app. You can leave the location coordinates out of the report before sharing.</p>
 
   <h2>What we do not do</h2>
-  <p>The app has no account or sign-in, no advertising, no analytics, and no third-party tracking. We do not sell or share your information.</p>
+  <p>The app has no account or sign-in and no advertising. Edict Digital does no analytics or tracking of its own; the only data collected beyond your phone is what ARCore collects for Google, described above. We do not sell or share your information.</p>
 
   <h2>Keeping and deleting your data</h2>
   <p>Your data stays on your phone until you delete it. You can delete an apartment, room or window in the app, or remove everything by uninstalling the app or clearing its data in Android settings.</p>
@@ -71,17 +73,19 @@
 
 <section id="tr" lang="tr">
   <h2>Biz kimiz</h2>
-  <p>SunSpot, Edict Digital'in geliştirdiği bir Android uygulamasıdır. Bir odanın pencerelerinden güneşin ne zaman girdiğini gösterir. Bu politika, uygulamanın bilgilerinle ne yaptığını açıklar. Kısacası: verilerin telefonunda kalır.</p>
+  <p>SunSpot, Edict Digital'in geliştirdiği bir Android uygulamasıdır. Bir odanın pencerelerinden güneşin ne zaman girdiğini gösterir. Bu politika, uygulamanın bilgilerinle ne yaptığını açıklar. Kısacası: eklediklerin telefonunda kalır; Google (AR taraması ve satın alma için) ve harita sağlayıcısı yalnızca aşağıda anlatılanları alır.</p>
 
   <h2>Uygulamanın telefonunda tuttukları</h2>
   <p>Eklediğin daireler, odalar ve pencereler, her pencerenin gökyüzü taraması, pencerenin baktığı yön ve dairenin konumu telefonundaki bir veritabanında saklanır. Bunlar Edict Digital'e ya da bize ait herhangi bir sunucuya gönderilmez. Uygulama için sunucumuz yoktur.</p>
 
   <h2>Kamera ve konum</h2>
-  <p>Bir pencereyi taramak için uygulama, gökyüzünün hangi kısımlarının açık olduğunu görmek için kamerayı, güneşin nerede olacağını hesaplamak için konumunu kullanır. Kamera görüntüleri telefonunda işlenir ve saklanmaz. Dairenin konumu daireyle birlikte telefonunda saklanır.</p>
+  <p>Bir pencereyi taramak için uygulama, gökyüzünün hangi kısımlarının açık olduğunu görmek için kamerayı, güneşin nerede olacağını hesaplamak için konumunu kullanır. Uygulama kamera görüntülerini telefonunda işler ve saklamaz; tarama sırasında ARCore bunların bir kısmını Google'a da gönderir (aşağıya bak). Dairenin konumu daireyle birlikte telefonunda saklanır.</p>
 
   <h2>Google hizmetleri</h2>
   <ul>
-    <li><strong>ARCore Geospatial API:</strong> tarama sırasında uygulama, pencerenin tam yönünü bulmak için Google'ın Geospatial API'sini kullanabilir. Bunun için Google, telefonundan kamera görüntülerini ve yaklaşık konumunu alır. Google bu veriyi <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> kapsamında işler.</li>
+    <li><strong>ARCore (Google Play Services for AR):</strong> tarama, Google'ın sağladığı ARCore üzerinde çalışır. ARCore, Google adına API'sinin nasıl kullanıldığına dair bilgileri, performans ve tanılama verilerini ve cihaz tanımlayıcılarını toplar; Google bunları ARCore'u çalıştırmak ve geliştirmek için kullanır.</li>
+    <li><strong>ARCore Geospatial API:</strong> tarama sırasında, kullanılabildiği her durumda uygulama, pencerenin tam yönünü bulmak için Google'ın Geospatial API'sini kullanır. Bunun için Google, telefonundan kamera görüntülerini ve cihazının hassas konumunu alır ve geçici olarak saklar.</li>
+    <li>Google, ARCore'un topladığı veriyi <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> kapsamında işler.</li>
     <li><strong>Google Play:</strong> Home Hunter Pass Google Play üzerinden satın alınır. Ödemeyi Google işler; uygulama kart ya da ödeme bilgilerini hiç görmez. Uygulama yalnızca Pass'in alınıp alınmadığını telefonunda hatırlar. Google Play, kendi politikaları kapsamında cihazın ve uygulama hakkında bilgi de toplayabilir.</li>
   </ul>
 
@@ -92,7 +96,7 @@
   <p>PDF güneş raporu oluşturabilirsin. Rapor, sen paylaşmayı seçene kadar (örneğin e-posta ya da mesajlaşma uygulamasıyla) telefonunda kalır. Paylaşmadan önce konum koordinatlarını rapordan çıkarabilirsin.</p>
 
   <h2>Yapmadıklarımız</h2>
-  <p>Uygulamada hesap ya da giriş, reklam, analitik ve üçüncü taraf takibi yoktur. Bilgilerini satmayız ve paylaşmayız.</p>
+  <p>Uygulamada hesap ya da giriş ve reklam yoktur. Edict Digital kendi adına analitik ya da takip yapmaz; telefonunun dışında toplanan tek veri, yukarıda anlatılan, ARCore'un Google için topladıklarıdır. Bilgilerini satmayız ve paylaşmayız.</p>
 
   <h2>Verilerin saklanması ve silinmesi</h2>
   <p>Verilerin sen silene kadar telefonunda kalır. Bir daireyi, odayı ya da pencereyi uygulama içinden silebilir; uygulamayı kaldırarak ya da Android ayarlarından verilerini temizleyerek her şeyi kaldırabilirsin.</p>
